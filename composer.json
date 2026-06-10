@@ -1,0 +1,18 @@
+{
+    "name": "ambula/health-system",
+    "description": "Doctor Appointment & Health Record Management System",
+    "require": {
+        "phpmailer/phpmailer": "^6.9",
+        "mpdf/mpdf": "^8.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Ambula\\": "src/"
+        }
+    },
+    "config": {
+        "allow-plugins": {
+            "composer/package-versions-deprecated": true
+        }
+    }
+}

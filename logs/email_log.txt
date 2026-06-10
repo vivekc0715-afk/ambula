@@ -1,0 +1,9 @@
+[2026-06-10 12:25:28] TO: vivekc0715@gmail.com | SUBJECT: Ambula Health — Your Account Credentials
+
+                        <h2>Welcome to Ambula Health, Dr. DR. Vivek Choudhury!</h2>
+                        <p>Your doctor account has been created. Use these credentials to log in:</p>
+                        <p><strong>Email:</strong> vivekc0715@gmail.com<br>
+                        <strong>Password:</strong> GYt9#wBNfU@V</p>
+                        <p>You will be asked to verify your email with an OTP on first login.</p>
+                        <p><a href='http://localhost/ambula/auth/login.php'>Login to Ambula Health →</a></p>
+------------------------------------------------------------

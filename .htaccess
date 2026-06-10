@@ -1,0 +1,33 @@
+Options -Indexes
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /ambula/
+
+    # Block direct access to sensitive directories
+    RewriteRule ^config/ - [F,L]
+    RewriteRule ^setup/install\.php - [F,L]
+
+    # Remove trailing slash
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^(.*)/$ /ambula/$1 [L,R=301]
+</IfModule>
+
+# Deny access to .env and config files
+<FilesMatch "\.(env|ini|log|sh|sql)$">
+    Order allow,deny
+    Deny from all
+</FilesMatch>
+
+# Security headers
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set X-XSS-Protection "1; mode=block"
+</IfModule>
+
+php_value upload_max_filesize 10M
+php_value post_max_size 10M
+php_value session.cookie_httponly 1
+php_value session.use_strict_mode 1
